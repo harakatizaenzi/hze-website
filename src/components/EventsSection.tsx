@@ -60,13 +60,6 @@ const EVENTS: HZEEvent[] = [
     venue: "HZE Mbezi",
     blurb: "Pour-over, French press, and fixing your home brew — hands on.",
   },
-  {
-    title: "HZE Christmas Carols Party",
-    dateISO: "2026-12-19",
-    category: "carols",
-    venue: "HZE Mbezi",
-    blurb: "Carols, kahawa, and the whole HZE community closing out the year together.",
-  },
 ];
 
 const CATEGORIES: Record<
