@@ -7,6 +7,7 @@ interface FooterProps {
 }
 
 const footerNav: { name: string; href: string; route?: Route }[] = [
+  { name: "About us", href: "#/about", route: "about" },
   { name: "Shop", href: "#products" },
   { name: "The ritual", href: "#/rituals", route: "rituals" },
   { name: "Stories", href: "#our-story" },

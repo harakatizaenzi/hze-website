@@ -7,7 +7,7 @@
 
 import { useSyncExternalStore } from "react";
 
-export type Route = "home" | "careers" | "rituals";
+export type Route = "home" | "careers" | "rituals" | "about";
 
 const ROUTE_EVENT = "hze:routechange";
 
@@ -23,9 +23,11 @@ export const getRoute = (): Route => {
   const hash = window.location.hash.replace(/^#/, "");
   if (hash.startsWith("/careers")) return "careers";
   if (hash.startsWith("/rituals")) return "rituals";
+  if (hash.startsWith("/about")) return "about";
   const path = window.location.pathname.replace(/\/+$/, "");
   if (path.endsWith("/careers") || path.endsWith("/jobs")) return "careers";
   if (path.endsWith("/rituals") || path.endsWith("/ritual")) return "rituals";
+  if (path.endsWith("/about") || path.endsWith("/about-us")) return "about";
   return "home";
 };
 

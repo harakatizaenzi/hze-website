@@ -20,6 +20,7 @@ import SafariYaLadha from './components/SafariYaLadha'
 import CareersCTA from './components/CareersCTA'
 import CareersPage from './components/CareersPage'
 import RitualsPage from './components/RitualsPage'
+import AboutPage from './components/AboutPage'
 import { useRoute } from './lib/router'
 
 
@@ -60,6 +61,20 @@ function App() {
         </a>
         <Header />
         <RitualsPage />
+        <Footer />
+        <WhatsAppFloat />
+      </div>
+    );
+  }
+
+  if (route === 'about') {
+    return (
+      <div className="min-h-screen bg-cream-aged">
+        <a href="#main-content" className="skip-link">
+          Skip to content
+        </a>
+        <Header />
+        <AboutPage />
         <Footer />
         <WhatsAppFloat />
       </div>
