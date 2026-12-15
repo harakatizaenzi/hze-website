@@ -11,6 +11,7 @@ interface HeaderProps {
 // `route` entries are their own page; the rest are sections of home.
 const NAV: { name: string; href: string; route?: Route }[] = [
   { name: "Home", href: "#home" },
+  { name: "About", href: "#/about", route: "about" },
   { name: "Shop", href: "#products" },
   { name: "Ritual", href: "#/rituals", route: "rituals" },
   { name: "Stories", href: "#our-story" },
